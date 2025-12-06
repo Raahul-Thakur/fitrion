@@ -1,0 +1,54 @@
+{
+    "meals": [
+      {
+        "name": "Oats with Peanut Butter & Banana",
+        "type": "breakfast",
+        "calories": 350,
+        "diet_types": ["veg", "vegan", "non-veg"],
+        "items": ["rolled oats", "peanut butter", "banana", "almond milk"]
+      },
+      {
+        "name": "Paneer & Veggie Bowl with Brown Rice",
+        "type": "lunch",
+        "calories": 550,
+        "diet_types": ["veg"],
+        "items": ["paneer", "brown rice", "mixed vegetables", "olive oil"]
+      },
+      {
+        "name": "Grilled Chicken with Quinoa & Salad",
+        "type": "lunch",
+        "calories": 600,
+        "diet_types": ["non-veg"],
+        "items": ["chicken breast", "quinoa", "salad greens"]
+      },
+      {
+        "name": "Greek Yogurt with Mixed Nuts",
+        "type": "snack",
+        "calories": 220,
+        "diet_types": ["veg", "non-veg"],
+        "items": ["greek yogurt", "almonds", "walnuts"]
+      },
+      {
+        "name": "Sprout Salad with Veggies",
+        "type": "snack",
+        "calories": 180,
+        "diet_types": ["veg", "vegan"],
+        "items": ["sprouts", "onion", "tomato", "coriander", "lemon"]
+      },
+      {
+        "name": "Dal, Brown Rice & Mixed Veg",
+        "type": "dinner",
+        "calories": 500,
+        "diet_types": ["veg", "vegan"],
+        "items": ["lentils", "brown rice", "mixed vegetables"]
+      },
+      {
+        "name": "Fish Curry with Rice & Salad",
+        "type": "dinner",
+        "calories": 550,
+        "diet_types": ["non-veg"],
+        "items": ["fish", "white rice", "salad"]
+      }
+    ]
+  }
+  

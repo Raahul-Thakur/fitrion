@@ -1,0 +1,50 @@
+{
+    "workouts": [
+      {
+        "day": "Day 1 - Upper Body",
+        "name": "Push-ups",
+        "sets": 3,
+        "reps": "8-12",
+        "muscle_group": "chest, triceps, shoulders",
+        "goals": ["fat_loss", "muscle_gain", "maintenance"],
+        "access": ["home", "gym"]
+      },
+      {
+        "day": "Day 1 - Upper Body",
+        "name": "Dumbbell Rows",
+        "sets": 3,
+        "reps": "10-12",
+        "muscle_group": "back, biceps",
+        "goals": ["muscle_gain", "maintenance"],
+        "access": ["gym", "home"]
+      },
+      {
+        "day": "Day 2 - Lower Body",
+        "name": "Bodyweight Squats",
+        "sets": 3,
+        "reps": "12-15",
+        "muscle_group": "quads, glutes",
+        "goals": ["fat_loss", "muscle_gain", "maintenance"],
+        "access": ["home", "gym"]
+      },
+      {
+        "day": "Day 2 - Lower Body",
+        "name": "Romanian Deadlifts (Dumbbells)",
+        "sets": 3,
+        "reps": "10-12",
+        "muscle_group": "hamstrings, glutes",
+        "goals": ["muscle_gain", "maintenance"],
+        "access": ["gym", "home"]
+      },
+      {
+        "day": "Day 3 - Full Body / Cardio",
+        "name": "Brisk Walk / Light Jog",
+        "sets": 1,
+        "reps": "20-30 min",
+        "muscle_group": "cardio",
+        "goals": ["fat_loss", "maintenance"],
+        "access": ["home", "gym"]
+      }
+    ]
+  }
+  
